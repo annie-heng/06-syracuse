@@ -72,9 +72,12 @@ def temps_de_vol_en_altitude(l):
     """
 
     # votre code ici
-    for i in range(len(l)-1):
+    tva = 0
+    for i in range(1, len(l)-1):
         if l[i+1]<l[0]:
-            return i
+            tva = i
+            break
+    return tva
 
 
 def altitude_maximale(l):
